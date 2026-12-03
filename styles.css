@@ -53,9 +53,6 @@ main {
   padding: 0 1rem;
 }
 
-section {
-  margin-bottom: 2.5rem;
-}
 
 section h2 {
   font-size: 1.5rem;
@@ -113,5 +110,19 @@ footer {
   padding: 1.5rem;
   background-color: #2b2d42;
   color: white;
-  margin-top: 2rem;
+}
+
+hr {
+  border: 3px solid #2b2d42 ; 
+  border-width: 20px;
+}
+
+.caleb {
+ display: flex;
+ flex-direction: row;
+}
+
+.kevin {
+  display: flex;
+  flex-direction: row;
 }
