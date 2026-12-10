@@ -1,12 +1,69 @@
 <!DOCTYPE html>
 <html>
-    <head>
-        <title>About Us</title>
-        <link href="styles2.css" rel="stylesheet">
-    </head>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>About Us</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
 <body>
-    <H1>About Us</H1>
-    
+    <main>
+        <section>
+            <header>
+                <h1>About Us</h1>
+            </header>
+            <h2>What We Do</h2>
+            <p id="whatWeDo">
+                We're learning full stack web development and are building small projects
+                along the way.
+            </p>
+        </section>
+
+        <section id="projects">
+            <h2>Our Projects</h2>
+            <ul>
+                <li class="centered">To-do list app</li>
+                <li class="centered">Weather app</li>
+                <li class="centered">Nonprofit website</li>
+            </ul>
+        </section>
+
+        <section id="contact">
+            <h2>Questions?</h2>
+            <p>Email: <a href="mailto:fjilakra@gmail.com">fjilakra@gmail.com</a></p>
+            <form>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" />
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" />
+
+                <button type="submit">Send</button>
+            </form>
+        </section>
+
+        <section id="contact">
+            <p>Email: <a href="mailto:caleb.d.johnston2011@gmail.com">caleb.d.johnston2011@gmail.com</a></p>
+            <form>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" />
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" />
+
+                <button type="submit">Send</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Kevin Xiao</p>
+        <p>&copy; 2026 Caleb Johnston</p>
+    </footer>
 
 </body>
+
 </html>
